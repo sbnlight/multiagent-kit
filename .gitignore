@@ -1,0 +1,13 @@
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
+.idea/
+.vscode/
+
+# Local ledger produced when *using* /team inside a host project.
+# It doesn't belong in this framework repo, but is listed here so a stray
+# copy never gets committed by accident.
+.claude/team-state/

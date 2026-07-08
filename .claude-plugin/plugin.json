@@ -1,0 +1,7 @@
+{
+  "name": "multiagent-kit",
+  "description": "Portable multi-agent dev framework: a Lead orchestrates planner/explorer/developer/tester/reviewer subagents to iterate on a task, backed by an on-disk task ledger for long-thread, compaction-resilient continuity. Entry command: /team.",
+  "version": "0.1.0",
+  "author": { "name": "multiagent-kit" },
+  "license": "MIT"
+}
